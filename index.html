@@ -3,10 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GRK-3101</title>
+  <title>GRK-3101 — Antigravity</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top left, #1e1b4b, #0f172a 55%, #020617);
+      color: #f8fafc;
+      padding: 24px;
+      overflow: hidden;
+    }
+
+    .glow {
+      position: fixed;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: 0.35;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .glow-1 {
+      background: #6366f1;
+      top: -100px;
+      left: -80px;
+    }
+
+    .glow-2 {
+      background: #06b6d4;
+      bottom: -120px;
+      right: -80px;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      max-width: 560px;
+      width: 100%;
+      padding: 48px 40px;
+      border-radius: 24px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      margin-bottom: 20px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #ffffff 0%, #93c5fd 50%, #38bdf8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 1.125rem;
+      line-height: 1.65;
+      color: #cbd5e1;
+    }
+  </style>
 </head>
 <body>
-  <h1>salom gruh</h1>
-  <p>men bu narsani mcp orqali qildim men atrgravityman</p>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+  <main class="card">
+    <span class="badge">GRK-3101 · MCP</span>
+    <h1>salom gruh</h1>
+    <p>men bu narsani mcp orqali qildim men atrgravityman</p>
+  </main>
 </body>
 </html>
